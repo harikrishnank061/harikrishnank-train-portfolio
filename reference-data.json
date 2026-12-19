@@ -1,0 +1,787 @@
+{
+  "site": {
+    "url": "https://pandey-anshika.vercel.app/"
+  },
+  "profile": {
+    "name": "Anshika Pandey",
+    "intro": "CS student who's worked across growth, financial markets and engineering.",
+    "bio": "I study Computer Science at Shiv Nadar University, with a minor in Economics, and graduate in 2027. My work so far spans engineering, financial markets and growth: a Kafka pipeline I built end to end at Coforge, quantitative trading strategies and OilIQ at Futures First, and growth at VaultCircle and Moonshot. Away from work, I play volleyball, take photos and travel.",
+    "photo": {
+      "src": "/profile.webp",
+      "alt": "Photo of Anshika Pandey"
+    },
+    "cutout": {
+      "src": "/profile-cutout.webp",
+      "alt": "Photo of Anshika Pandey"
+    },
+    "interests": [
+      "Volleyball",
+      "Photography",
+      "Travelling"
+    ]
+  },
+  "stops": [
+    {
+      "id": "home",
+      "title": "Home Station",
+      "boardName": "HOME STATION",
+      "platform": 0,
+      "icon": "station",
+      "direction": [
+        0.084,
+        0.316,
+        0.945
+      ],
+      "side": "left",
+      "building": "homeStation"
+    },
+    {
+      "id": "about",
+      "title": "About me",
+      "boardName": "ABOUT ME",
+      "platform": 1,
+      "icon": "cottage",
+      "direction": [
+        0.295,
+        -0.713,
+        0.636
+      ],
+      "side": "left",
+      "building": "cottage"
+    },
+    {
+      "id": "education",
+      "title": "Education",
+      "boardName": "EDUCATION",
+      "platform": 2,
+      "icon": "campus",
+      "direction": [
+        0.282,
+        -0.908,
+        -0.311
+      ],
+      "side": "right",
+      "building": "campusHall",
+      "framing": {
+        "distance": 7,
+        "height": 6.5,
+        "yawDeg": -45
+      }
+    },
+    {
+      "id": "experience",
+      "title": "Experience",
+      "boardName": "EXPERIENCE",
+      "platform": 3,
+      "icon": "briefcase",
+      "direction": [
+        -0.786,
+        -0.557,
+        -0.268
+      ],
+      "side": "left",
+      "building": "cluster",
+      "childIds": [
+        "futures-first",
+        "moonshot",
+        "coforge",
+        "vaultcircle"
+      ],
+      "platformOrder": [
+        "coforge",
+        "vaultcircle",
+        "futures-first"
+      ]
+    },
+    {
+      "id": "projects",
+      "title": "Projects",
+      "boardName": "PROJECTS",
+      "platform": 4,
+      "icon": "gears",
+      "direction": [
+        -0.82,
+        0.277,
+        0.501
+      ],
+      "side": "left",
+      "building": "cluster",
+      "childIds": [
+        "oiliq",
+        "kafka-pipeline"
+      ],
+      "framing": {
+        "height": 5.5
+      }
+    },
+    {
+      "id": "skills",
+      "title": "Skills",
+      "boardName": "SKILLS",
+      "platform": 5,
+      "icon": "telescope",
+      "direction": [
+        -0.378,
+        0.903,
+        -0.203
+      ],
+      "side": "left",
+      "building": "observatory"
+    },
+    {
+      "id": "achievements",
+      "title": "Achievements and Leadership",
+      "boardName": "ACHIEVEMENTS",
+      "platform": 6,
+      "icon": "trophy",
+      "direction": [
+        -0.032,
+        0.154,
+        -0.988
+      ],
+      "side": "right",
+      "building": "trophyHall"
+    },
+    {
+      "id": "gallery",
+      "title": "Gallery",
+      "boardName": "GALLERY",
+      "platform": 7,
+      "icon": "frame",
+      "direction": [
+        0.854,
+        -0.16,
+        -0.495
+      ],
+      "side": "left",
+      "building": "galleryHouse"
+    },
+    {
+      "id": "contact",
+      "title": "Contact",
+      "boardName": "CONTACT",
+      "platform": 8,
+      "icon": "envelope",
+      "direction": [
+        0.69,
+        0.653,
+        0.311
+      ],
+      "side": "left",
+      "building": "postOffice"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "futures-first",
+      "company": "Futures First",
+      "role": "Financial Markets Intern",
+      "start": "2026-05",
+      "end": "2026-07",
+      "location": "Gurgaon",
+      "team": "TODO: team or desk name",
+      "summary": "Learned the markets and quantitative analysis, then developed trading strategies, coded them in C++ and backtested them on 10 years of data. As an extra initiative, I also built OilIQ, a research tool for crude oil.",
+      "building": "futuresFirst",
+      "relatedIds": [
+        "oiliq"
+      ],
+      "caseStudy": {
+        "context": "Financial markets internship focused on crude oil market research, supporting trading and strategy decisions.",
+        "whatIDid": [
+          "Learned how the markets work, then the commodities market we worked on, and the indicators used in quantitative analysis.",
+          "Developed quantitative trading strategies that signal when to buy and sell, and coded them in C++.",
+          "Backtested the strategies on 10 years of spreads, outrights and flies, then built a portfolio of them, chosen so they do well together across the whole period and after it.",
+          "Analysed 10+ years of market data to identify trends and patterns, turning research into actionable insights for trading and strategy decisions.",
+          "Designed a rule-based framework to score and categorise market sentiment, turning unstructured market signals into a standardised, comparable metric for faster decisions.",
+          "On top of this, proposed and independently built OilIQ (see Projects)."
+        ],
+        "results": [
+          "OilIQ automated a 30–45 minute manual reporting workflow while improving data accuracy."
+        ],
+        "stack": [
+          "C++"
+        ],
+        "linksNote": "Private to Futures First."
+      }
+    },
+    {
+      "id": "moonshot",
+      "company": "Moonshot",
+      "tag": "YC S'26",
+      "role": "Growth Fellow",
+      "start": "2026-08",
+      "end": "2026-10",
+      "summary": "Growth on LinkedIn for a YC-backed startup: I wrote targeted content around the product. A single post reached 45k+ impressions."
+    },
+    {
+      "id": "coforge",
+      "company": "Coforge",
+      "formerly": "NIIT Technologies",
+      "role": "Software Development Intern",
+      "start": "2025-06",
+      "end": "2025-08",
+      "location": "Greater Noida",
+      "summary": "Built a scheduled Kafka message-processing pipeline and its reporting dashboard end to end, learning Kafka and Spring Boot on the job. I started by writing the business requirements document.",
+      "building": "coforge",
+      "relatedIds": [
+        "kafka-pipeline"
+      ],
+      "caseStudy": {
+        "context": "Software development, working on a Kafka pipeline.",
+        "whatIDid": [
+          "Before building anything, wrote a business requirements document (BRD) to set down what the project needed.",
+          "Learned Kafka, starting with its producer–consumer workflow, and Spring Boot, both for the first time, then built the project end to end by myself, with the backend in Spring Boot.",
+          "Scheduled processing of messages in the pipeline without message loss.",
+          "Analysed data flow, data reconciliation, and failure/anomaly scenarios to design a reprocessing mechanism for uncommitted Kafka transactions.",
+          "Converted business requirements into end-to-end technical workflows and reporting logic, defining APIs and data models aligned with reporting standards."
+        ],
+        "results": [
+          "Data integrity and zero data loss.",
+          "The scheduled consumer processes 10,000+ messages per day."
+        ],
+        "stack": [
+          "Apache Kafka",
+          "Spring Boot",
+          "React",
+          "REST API",
+          "Chart.js"
+        ],
+        "linksNote": "Private to Coforge."
+      }
+    },
+    {
+      "id": "vaultcircle",
+      "company": "VaultCircle",
+      "role": "Founder's Office Intern",
+      "start": "2025-11",
+      "end": "2026-01",
+      "location": "Remote",
+      "summary": "In the founder's office of a company that runs CXO conferences: I led 10+ marketing and branding campaigns, hired 5+ full-time employees and held CXO calls for partnerships.",
+      "building": "vaultCircle",
+      "caseStudy": {
+        "context": "VaultCircle organises CXO conferences, including a family office conference. In the founder's office I planned strategy and supported the founder across marketing, branding, hiring, partnerships and the family office conference.",
+        "whatIDid": [
+          "Led 10+ marketing and branding campaigns.",
+          "Hired 5+ full-time employees, while an intern myself.",
+          "Held calls with CXO-level leaders and Family Office heads for partnerships, presenting data-backed insights, and sat in on pitch meetings.",
+          "Led and executed 10+ cross-functional initiatives."
+        ],
+        "results": [
+          "Sourced a lead that leadership closed for a Rs. 3L sponsorship.",
+          "3.5× expansion of the company's LinkedIn audience."
+        ],
+        "stack": [
+          "TODO: stack"
+        ],
+        "linksNote": "TODO: links"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "oiliq",
+      "name": "OilIQ",
+      "summary": "A research tool that automates a crude oil trader's research workflow. It reads the weekly reports (such as the EIA's) alongside seasonality and 10+ years of market data, and gives a fact-based interpretation of what's happening right now: a dashboard with charts plus a detailed generated report, built as a RAG pipeline.",
+      "role": "Proposed and built it independently, during the Futures First internship.",
+      "building": "oilIQ",
+      "relatedIds": [
+        "futures-first"
+      ],
+      "caseStudy": {
+        "context": "A self-started extra initiative at Futures First, after I spotted a gap in the research process. Traders rely on reports published weekly or monthly, packed with numbers, abbreviations and interpretations. As a beginner I found it hard to work out what the numbers and abbreviations meant and how to interpret them, and reading the reports took a lot of time.",
+        "users": "Traders who rely on regularly published (weekly or monthly) crude oil reports; also useful for beginners learning to read them.",
+        "whatIDid": [
+          "Used the weekly reports (such as the EIA's) and 10+ years of market data to show how seasonality works and what each report signals: for example, what it means when an inventory change is bigger than usual.",
+          "Added rule-based interpretations, so every reading rests on facts.",
+          "Built a RAG pipeline with ChromaDB, sentence-transformer embeddings and Cerebras LLMs to retrieve, reconcile, analyse and synthesise market insights and KPIs.",
+          "Built a modular analytics and reporting pipeline combining 10+ years of quantitative market data with AI-generated analyses.",
+          "Used ChatGPT and Codex to speed up prototyping, debugging and iteration."
+        ],
+        "results": [
+          "Cut manual analysis time by 30–45 minutes per report while improving data accuracy.",
+          "Automates the research routine traders usually do by hand, with charts and a detailed report for easier, earlier interpretation."
+        ],
+        "stack": [
+          "Python",
+          "RAG",
+          "ChromaDB",
+          "Sentence Transformers",
+          "Cerebras LLM",
+          "Excel"
+        ],
+        "linksNote": "Private to Futures First."
+      }
+    },
+    {
+      "id": "kafka-pipeline",
+      "name": "Scheduled Kafka-Based Message Processing Pipeline with Visualization Dashboard",
+      "shortName": "Kafka pipeline",
+      "summary": "A scheduled Kafka consumer that processes 10,000+ messages a day with zero data loss, plus a dashboard of processed, deferred and failed messages. Built end to end at Coforge, with a Spring Boot backend.",
+      "role": "Software Development Intern, Coforge",
+      "building": "kafkaYard",
+      "relatedIds": [
+        "coforge"
+      ],
+      "caseStudy": {
+        "context": "Scheduled processing of messages in a Kafka pipeline without message loss.",
+        "whatIDid": [
+          "Built it end to end on my own, learning Kafka and Spring Boot along the way.",
+          "Designed and built a scheduled Kafka consumer with manual offset management.",
+          "Built an interactive management reporting dashboard showing processed, deferred and failed message statistics through dynamic charts and KPIs."
+        ],
+        "results": [
+          "10,000+ messages per day with zero data loss.",
+          "Operational visibility into pipeline performance."
+        ],
+        "stack": [
+          "Apache Kafka",
+          "Spring Boot",
+          "React",
+          "REST API",
+          "Chart.js"
+        ],
+        "linksNote": "Private to Coforge."
+      }
+    }
+  ],
+  "education": [
+    {
+      "id": "snu",
+      "school": "Shiv Nadar University",
+      "location": "Greater Noida",
+      "qualification": "B.Tech",
+      "field": "Computer Science",
+      "minor": "Economics",
+      "start": "2023",
+      "end": "2027",
+      "scores": [
+        {
+          "label": "CGPA",
+          "value": "8.29"
+        },
+        {
+          "label": "Economics minor CGPA",
+          "value": "8.66"
+        }
+      ]
+    },
+    {
+      "id": "gyan-bharati",
+      "school": "Gyan Bharati School",
+      "location": "New Delhi",
+      "end": "2023",
+      "scores": [
+        {
+          "label": "Class 12",
+          "value": "94.6%"
+        },
+        {
+          "label": "Class 10",
+          "value": "90.8%"
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "ai-product",
+      "name": "AI and product tools",
+      "skills": [
+        {
+          "id": "rag",
+          "name": "RAG pipelines",
+          "usedIn": [
+            "oiliq"
+          ]
+        },
+        {
+          "id": "llms",
+          "name": "LLMs (Cerebras)",
+          "usedIn": [
+            "oiliq"
+          ]
+        },
+        {
+          "id": "prompting",
+          "name": "Prompt engineering",
+          "usedIn": [
+            "oiliq"
+          ]
+        },
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT",
+          "usedIn": [
+            "oiliq"
+          ]
+        },
+        {
+          "id": "codex",
+          "name": "Codex",
+          "usedIn": [
+            "oiliq"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analytics",
+      "name": "Analytics and reporting",
+      "skills": [
+        {
+          "id": "excel",
+          "name": "Microsoft Excel",
+          "usedIn": [
+            "oiliq"
+          ]
+        },
+        {
+          "id": "market-research",
+          "name": "Market research",
+          "usedIn": [
+            "futures-first",
+            "oiliq"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "languages",
+      "name": "Languages and tools",
+      "skills": [
+        {
+          "id": "python",
+          "name": "Python",
+          "usedIn": [
+            "oiliq"
+          ]
+        },
+        {
+          "id": "java",
+          "name": "Java",
+          "usedIn": [
+            "coforge",
+            "kafka-pipeline"
+          ]
+        },
+        {
+          "id": "cpp",
+          "name": "C++",
+          "usedIn": [
+            "futures-first"
+          ]
+        },
+        {
+          "id": "sql",
+          "name": "SQL",
+          "usedIn": [
+            "TODO: where I used it"
+          ]
+        },
+        {
+          "id": "spring-boot",
+          "name": "Spring Boot",
+          "usedIn": [
+            "coforge",
+            "kafka-pipeline"
+          ]
+        },
+        {
+          "id": "kafka",
+          "name": "Apache Kafka",
+          "usedIn": [
+            "coforge",
+            "kafka-pipeline"
+          ]
+        }
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "id": "volleyball",
+      "title": "Volleyball",
+      "kind": "sport",
+      "results": [
+        "Gold, IIT BHU (inter-institute tournament)",
+        "Silver, IIT Roorkee (inter-institute tournament)",
+        "Played the North Zone AIU volleyball tournament (Kashmir)"
+      ],
+      "year": "TODO: years"
+    },
+    {
+      "id": "class-rep",
+      "title": "Class Representative",
+      "kind": "leadership",
+      "results": [
+        "CSE Batch '27"
+      ]
+    },
+    {
+      "id": "acm-w",
+      "title": "ACM-W Hackathon",
+      "kind": "hackathon",
+      "results": [
+        "Top 5 finalist"
+      ],
+      "details": "TODO: details"
+    },
+    {
+      "id": "sih-2025",
+      "title": "Smart India Hackathon (SIH) 2025",
+      "kind": "hackathon",
+      "results": [
+        "3rd place, college-level qualifier"
+      ],
+      "details": "TODO: details"
+    }
+  ],
+  "contact": {
+    "email": "pandey.anshika.2706@gmail.com",
+    "links": [
+      {
+        "id": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/anshika21pandey"
+      },
+      {
+        "id": "github",
+        "label": "GitHub",
+        "url": "https://github.com/anshika-pandey-2106"
+      },
+      {
+        "id": "leetcode",
+        "label": "LeetCode",
+        "url": "https://leetcode.com/u/anshikapandey2121/"
+      }
+    ],
+    "resume": {
+      "label": "Résumé",
+      "href": "/resume.pdf"
+    }
+  },
+  "gallery": [
+    {
+      "id": "01",
+      "src": "/gallery/01.webp",
+      "thumb": "/gallery/thumbs/01.webp",
+      "w": 1600,
+      "h": 900,
+      "tint": "#616267",
+      "alt": "A stone house with a red roof among tall pines on a ridge, above rows of hills under big white clouds"
+    },
+    {
+      "id": "02",
+      "src": "/gallery/02.webp",
+      "thumb": "/gallery/thumbs/02.webp",
+      "w": 1600,
+      "h": 1070,
+      "tint": "#2e2a1a",
+      "alt": "A road through an avenue of trees at sunrise, the sun low through the leaves, with two dogs on the road"
+    },
+    {
+      "id": "03",
+      "src": "/gallery/03.webp",
+      "thumb": "/gallery/thumbs/03.webp",
+      "w": 1200,
+      "h": 1600,
+      "tint": "#0a0a0e",
+      "alt": "A lamp glowing among bare branches and leaves at night"
+    },
+    {
+      "id": "04",
+      "src": "/gallery/04.webp",
+      "thumb": "/gallery/thumbs/04.webp",
+      "w": 1200,
+      "h": 1600,
+      "tint": "#6a5a55",
+      "alt": "Anshika standing beside a red sports car at a race track, in front of a grandstand"
+    },
+    {
+      "id": "05",
+      "src": "/gallery/05.webp",
+      "thumb": "/gallery/thumbs/05.webp",
+      "w": 1600,
+      "h": 1200,
+      "tint": "#826e72",
+      "alt": "Anshika crouching to cuddle a fluffy ginger dog"
+    },
+    {
+      "id": "06",
+      "src": "/gallery/06.webp",
+      "thumb": "/gallery/thumbs/06.webp",
+      "w": 1080,
+      "h": 1379,
+      "tint": "#634f48",
+      "alt": "A white dog in a red knitted jumper, lying on a blanket and looking up at the camera"
+    }
+  ],
+  "ui": {
+    "meta": {
+      "shareImageAlt": "Anshika Pandey's photo, name and intro on a glass panel beside a little low-poly planet with a train on its track",
+      "shortName": "Anshika"
+    },
+    "todo": "TODO",
+    "loader": {
+      "label": "Laying the tracks…",
+      "progress": "{percent}% loaded"
+    },
+    "landing": {
+      "ride": "Ride the train",
+      "express": "Express: 30-second version",
+      "links": "Quick links",
+      "email": "Email"
+    },
+    "corner": {
+      "resume": "Résumé",
+      "contact": "Contact"
+    },
+    "board": {
+      "label": "Departure board",
+      "now": "NOW",
+      "next": "NEXT",
+      "departing": "DEPARTING",
+      "previous": "Previous stop: {stop}",
+      "nextButton": "Next stop: {stop}",
+      "openCard": "Open the card for {stop}",
+      "arrived": "Arrived at {stop}, platform {platform}",
+      "departingTo": "Departing for {stop}"
+    },
+    "hotbar": {
+      "label": "Stops",
+      "current": "you are here",
+      "visited": "visited",
+      "reset": "Reset journey",
+      "resetHint": "Put the stops you have visited back to sleep"
+    },
+    "card": {
+      "platform": "Platform {platform}",
+      "continue": "Continue journey to {stop}",
+      "close": "Close",
+      "expand": "Show more of the card",
+      "shrink": "Show less of the card",
+      "readCaseStudy": "Read the case study",
+      "hideCaseStudy": "Hide the case study",
+      "related": "See also"
+    },
+    "caseStudy": {
+      "context": "Context",
+      "users": "Who it’s for",
+      "whatIDid": "What I did",
+      "results": "Results",
+      "stack": "Stack",
+      "links": "Links"
+    },
+    "home": {
+      "hint": "Use the board, the stops along the bottom, the arrow keys or tap a building to travel."
+    },
+    "about": {
+      "interests": "Interests"
+    },
+    "education": {
+      "minor": "Minor",
+      "coursework": "Coursework",
+      "scores": "Scores"
+    },
+    "skills": {
+      "usedIn": "Used in",
+      "showInGarden": "Pick a skill to light its crystal in the garden."
+    },
+    "gallery": {
+      "placeholder": "The gallery is still being hung. Photos arrive in a later update.",
+      "open": "Open the gallery",
+      "count": "{count} photos",
+      "close": "Close",
+      "previous": "Previous photo",
+      "next": "Next photo",
+      "counter": "{n} / {total}",
+      "lightbox": "Photo viewer",
+      "hint": "Swipe or use the arrow keys",
+      "hintTouch": "Swipe to browse, down to close"
+    },
+    "contact": {
+      "email": "Email",
+      "elsewhere": "Elsewhere"
+    },
+    "postcard": {
+      "heading": "Send a postcard",
+      "intro": "Write a few lines and the mail plane takes them to my inbox.",
+      "name": "Your name",
+      "email": "Your email",
+      "message": "Message",
+      "send": "Send postcard",
+      "sending": "Sending…",
+      "stamp": "Sent",
+      "sent": "Your postcard is on its way. Thank you!",
+      "again": "Write another",
+      "error": "The postcard couldn't be sent.",
+      "retry": "Try again",
+      "emailInstead": "Send it by email instead",
+      "byEmailOnly": "Send by email",
+      "privacy": "Your email is only used to reply to you.",
+      "subject": "Postcard from {name}",
+      "required": "Please fill this in.",
+      "badEmail": "That email address doesn't look right."
+    },
+    "lanterns": {
+      "heading": "Lantern Hill",
+      "intro": "Leave a short note as a lantern on the hill beside the post office. It lights up for everyone once I've read it.",
+      "open": "Leave a lantern",
+      "read": "Read the lanterns ({count})",
+      "hide": "Hide the lanterns",
+      "listLabel": "Lanterns on the hill",
+      "none": "No lanterns on the hill yet.",
+      "message": "Your message",
+      "counter": "{n} / {max}",
+      "name": "First name (optional)",
+      "flag": "Show my country's flag",
+      "send": "Hang my lantern",
+      "sending": "Hanging it…",
+      "cancel": "Cancel",
+      "privacy": "No email or IP address is stored: only your note, your first name and, if you tick the box, your country.",
+      "sent": "Your lantern is on the hill, waiting to be lit. It glows for everyone once I've read it.",
+      "another": "Leave another",
+      "done": "Done",
+      "errors": {
+        "empty": "Please write a message.",
+        "long": "Please keep it to {max} characters.",
+        "name": "Just a first name, in letters, please.",
+        "link": "No links, emails or phone numbers, please.",
+        "words": "Let's keep the hill friendly: please reword that.",
+        "rate": "That's three lanterns today. Come back tomorrow!",
+        "down": "The hill can't take lanterns right now. Please try again later."
+      },
+      "signature": "— {name}",
+      "anonymous": "A visitor",
+      "waiting": "Waiting to be lit",
+      "sign": {
+        "title": "Leave a lantern",
+        "tap": "Tap here to write one",
+        "click": "Click here to write one"
+      }
+    },
+    "scenery": {
+      "baa": "Baa!"
+    },
+    "cab": {
+      "label": "Driver's cab",
+      "seat": "Driver's seat",
+      "seatHint": "Ride in the engine's cab",
+      "leave": "Leave the cab",
+      "leaveHint": "Back to the station view (Esc)",
+      "ride": "Ride the loop",
+      "rideHint": "Go all the way round, stopping at every station",
+      "stop": "Stop the loop",
+      "stopHint": "Stop at the next station",
+      "entered": "In the driver's seat. Drag to look around; Esc to leave.",
+      "left": "Left the cab."
+    },
+    "text": {
+      "contents": "Contents",
+      "back": "Back to the planet",
+      "print": "Print",
+      "webglNotice": "Your browser can’t show the 3D planet, so here is the text version.",
+      "noscript": "This site needs JavaScript for the 3D planet. Here are the essentials:"
+    }
+  }
+}
